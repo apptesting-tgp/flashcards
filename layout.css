@@ -1,0 +1,95 @@
+.container {
+    max-width: 380px;
+    margin: auto;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #999;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.title {
+    font-size: 26px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Barra inferior fixa */
+.bottom-nav {
+    position: fixed;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    width: 90%;
+    max-width: 380px;
+    border-radius: 40px;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.nav-item {
+    text-align: center;
+    color: #1c6df2;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+
+.icon-img {
+    width: 32px;   
+    height: 32px;  
+    margin-bottom: 4px; 
+}
+
+.nav-center {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: orange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    color: white;
+    position: relative;
+    top: -25px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Overlay para pop-up */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 50;
+}

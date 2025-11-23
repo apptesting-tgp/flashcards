@@ -1,0 +1,81 @@
+/* Inputs com labels flutuantes */
+.block-name-field,
+.flash-input {
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.block-name-field input,
+.flash-input textarea {
+    width: 100%;
+    padding: 14px;
+    padding-top: 26px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.floating-label {
+    position: absolute;
+    top: 6px;
+    left: 14px;
+    color: #777;
+    font-size: 13px;
+    pointer-events: none;
+}
+
+/* Área fixa de ações inferior */
+.bottom-actions {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    background: #fff;
+    border-top: 1px solid #eee;
+    box-sizing: border-box;
+}
+
+.action-btn {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    font-size: 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    min-width: 0;
+}
+
+.finalize {
+    background: #6c63ff;
+    color: #fff;
+}
+
+.add {
+    background: #ffab40;
+    color: #fff;
+}
+
+/* Botões do popup */
+.popup-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    background: #1d6fff;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.popup-btn.outline {
+    background: white;
+    color: #1d6fff;
+    border: 2px solid #1d6fff;
+}

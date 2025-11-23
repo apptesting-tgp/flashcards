@@ -1,0 +1,6 @@
+@media (max-width: 360px) {
+    .action-btn {
+        font-size: 14px;
+        padding: 12px;
+    }
+}

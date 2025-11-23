@@ -1,0 +1,195 @@
+/* edit-deck.css */
+
+/* BASE */
+body {
+    margin: 0;
+    background: linear-gradient(to bottom, #dfe8ff, #f7faff);
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header-top {
+    background: linear-gradient(to bottom right, #1d6fff, #32a5ff);
+    padding: 20px 20px 25px;
+    border-bottom-left-radius: 22px;
+    border-bottom-right-radius: 22px;
+    color: white;
+    position: relative;
+    text-align: left;
+}
+
+.back-btn {
+    font-size: 22px;
+    cursor: pointer;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.deck-title {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* TABS */
+.tabs {
+    display: flex;
+    background: white;
+    padding: 0 20px;
+    transform: translateY(10px);
+}
+
+.tab {
+    flex: 1;
+    padding: 14px 0;
+    text-align: center;
+    background: none;
+    border: none;
+    font-size: 16px;
+    color: #777;
+    cursor: pointer;
+}
+
+.tab.active {
+    color: #005aff;
+    font-weight: bold;
+    border-bottom: 3px solid #005aff;
+}
+
+/* CONTENT */
+.content {
+    padding: 30px 20px 20px;
+}
+
+/* BLOCK EDIT */
+.block-edit {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+.block-edit label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.block-edit input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* CARDS DO BLOCO */
+/* CONTÊINER DE CARTÕES */
+#cards-container {
+    margin-top: 40px; /* aumentei para empurrar os cartões para baixo */
+    display: flex;
+    flex-direction: column;
+    gap: 18px; /* espaço entre os cartões */
+}
+
+/* Garantir que cada cartão tenha posicionamento adequado */
+#cards-container .card-item {
+    position: relative;
+    z-index: 1; /* mantém botão de excluir acima do cartão */
+}
+
+
+.flash-input {
+    background: white;
+    padding: 15px;
+    border-radius: 16px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.06);
+    margin-bottom: 12px;
+    position: relative;
+}
+
+.flash-input label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+    color: #555;
+    font-size: 14px;
+}
+
+.flash-input input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+/* BOTÕES DE CARD */
+.delete-card {
+    position: absolute;
+    right: 5px;
+    top: 1px;          /* mais para cima dentro do cartão */
+    background: #ff5959;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 12px; /* mantém espaço interno */
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.delete-card:hover {
+    background: #ff2e2e;
+}
+
+/* BOTÕES PRINCIPAIS */
+#add-card-btn, #save-block-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-top: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.22);
+    color: white;
+    background: #1d6fff;
+}
+
+#add-card-btn:hover, #save-block-btn:hover {
+    background: #005aff;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 420px) {
+    .deck-title {
+        font-size: 20px;
+        padding: 0 35px;
+    }
+
+    .flash-input input {
+        font-size: 14px;
+    }
+
+    .block-edit input {
+        font-size: 15px;
+    }
+
+    #add-card-btn, #save-block-btn {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .delete-card {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+}
